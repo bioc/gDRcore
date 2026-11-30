@@ -1,3 +1,8 @@
+## gDRcore 1.12.2 - 2026-11-30
+* fix the `Duration` rounding of `cleanup_metadata()` and the co-dilution cap of isobologram points
+* fix `create_SE()` rewriting substrings of untreated tags, and SE cell line annotation going to `rowData`
+* fix the pipeline dropping the warnings and log messages of `create_SE()` and `normalize_SE()`
+
 ## gDRcore 1.12.1 - 2026-11-24
 * fix the combination fits not recording their `fit_args`, so a replay used the default solver
 * fix `musyc_fit_fn()` computing the Jacobian twice per iteration; fits are identical and about 1.75x faster
@@ -822,3 +827,4 @@
 
 ## gDRcore 0.0.1.15 - 2020-07-08
 * dependencies
+
